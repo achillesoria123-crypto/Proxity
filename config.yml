@@ -1,0 +1,10 @@
+# Big title text shown on screen
+title: "ProxitySmp"
+
+# Time in seconds
+fade-in: 0.2
+stay: 2.3
+fade-out: 0.5
+
+# Also send the announcement in chat
+send-in-chat: true
