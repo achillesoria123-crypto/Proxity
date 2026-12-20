@@ -1,0 +1,21 @@
+name: RestartCountdown
+version: 1.0.0
+main: com.proxitysmp.restart.RestartCountdown
+api-version: "1.21"
+description: Restart countdown title for ProxitySmp
+commands:
+  rc:
+    description: Start a restart countdown
+    usage: /rc <number> <seconds|minutes|hours>
+    permission: restartcountdown.use
+  rctest:
+    description: Test the restart countdown (does NOT restart the server)
+    usage: /rctest <number> <seconds|minutes|hours>
+    permission: restartcountdown.use
+  rcancel:
+    description: Cancel the restart countdown
+    usage: /rcancel
+    permission: restartcountdown.use
+permissions:
+  restartcountdown.use:
+    default: op
